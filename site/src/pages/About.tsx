@@ -4,16 +4,28 @@ const pStyle: React.CSSProperties = {
   lineHeight: 1.65,
 };
 
+const linkStyle: React.CSSProperties = {
+  borderBottom: "1px solid var(--border)",
+};
+
 export default function About() {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
       <p style={pStyle}>
-        I'm a product-oriented software engineer building AI systems at
-        Glidepath.
+        I’m Jack. I love to build things and to learn things.
       </p>
       <p style={pStyle}>
-        I work across the stack on customer products, designing data
-        pipelines, our agent harness, and user experiences.
+        Currently, I’m building AI systems at{" "}
+        <a
+          href="https://glidepath.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={linkStyle}
+        >
+          Glidepath
+        </a>
+        , where I work across the stack on customer products. Most of my work
+        here is centered around our agent harness.
       </p>
       <p style={pStyle}>
         Previously, I ran a{" "}
@@ -21,38 +33,42 @@ export default function About() {
           href="https://umako.co"
           target="_blank"
           rel="noopener noreferrer"
-          style={{ borderBottom: "1px solid var(--border)" }}
+          style={linkStyle}
         >
           software agency
         </a>{" "}
         building custom applications for clients. Before that, I worked on
-        data systems at Spectrum, including an{" "}
-        <a
-          href="/projects/spectrum-analytics"
-          style={{ borderBottom: "1px solid var(--border)" }}
-        >
-          analytics tool
+        data systems at Spectrum, including leading development on an{" "}
+        <a href="/projects/spectrum-analytics" style={linkStyle}>
+          internal analytics tool
         </a>{" "}
-        that product teams used to explore viewership data.
+        that supported product teams across the country.
       </p>
       <p style={pStyle}>
-        Sometimes I go on side quests. A recent one is a{" "}
-        <a
-          href="/projects/black-horse-reserve"
-          style={{ borderBottom: "1px solid var(--border)" }}
-        >
-          distributed booking system
+        Sometimes I side quest and build side projects. Recently these have
+        included a{" "}
+        <a href="/projects/black-horse-reserve" style={linkStyle}>
+          service that uses a fleet of cloud workers
         </a>{" "}
-        for hard-to-get restaurant tables.
+        to snipe dinner reservations, and a{" "}
+        <a
+          href="https://apps.apple.com/us/app/kettlebell-interval-timer/id6759739598"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={linkStyle}
+        >
+          native iOS workout timer
+        </a>
+        .
       </p>
       <p style={pStyle}>
-        I studied data science, business, and psychology at the
-        University of Colorado, where I did{" "}
+        I studied data science and psychology at the University of Colorado,
+        where I did{" "}
         <a
           href="https://www.colorado.edu/lab/shine/"
           target="_blank"
           rel="noopener noreferrer"
-          style={{ borderBottom: "1px solid var(--border)" }}
+          style={linkStyle}
         >
           HCI research
         </a>{" "}
@@ -61,7 +77,7 @@ export default function About() {
           href="https://www.tandfonline.com/doi/full/10.1080/1463922X.2022.2086644"
           target="_blank"
           rel="noopener noreferrer"
-          style={{ borderBottom: "1px solid var(--border)" }}
+          style={linkStyle}
         >
           paper
         </a>{" "}
