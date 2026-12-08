@@ -8,49 +8,42 @@ export default function About() {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
       <p style={pStyle}>
-        I'm a product-oriented software engineer. I work at Spectrum
-        building data systems and run{" "}
+        I'm a product-oriented software engineer building AI systems at
+        Glidepath.
+      </p>
+      <p style={pStyle}>
+        I work across the stack on customer products, designing data
+        pipelines, our agent harness, and user experiences.
+      </p>
+      <p style={pStyle}>
+        Previously, I ran a{" "}
         <a
           href="https://umako.co"
           target="_blank"
           rel="noopener noreferrer"
           style={{ borderBottom: "1px solid var(--border)" }}
         >
-          Umako Labs
+          software agency
         </a>{" "}
-        on the side.
-      </p>
-      <p style={pStyle}>
-        At Spectrum, I built an{" "}
+        building custom applications for clients. Before that, I worked on
+        data systems at Spectrum, including an{" "}
         <a
           href="/projects/spectrum-analytics"
           style={{ borderBottom: "1px solid var(--border)" }}
         >
-          internal analytics app
+          analytics tool
         </a>{" "}
-        that lets product teams explore and report on large-scale viewership
-        data. Through Umako Labs, I build custom applications for clients.
-        We're currently working on 2 active projects.
+        that product teams used to explore viewership data.
       </p>
       <p style={pStyle}>
-        I also like to build and ship independent projects. Lately that's been
-        an automated{" "}
+        Sometimes I go on side quests. A recent one is a{" "}
         <a
           href="/projects/black-horse-reserve"
           style={{ borderBottom: "1px solid var(--border)" }}
         >
-          restaurant reservation system
+          distributed booking system
         </a>{" "}
-        and a native iOS{" "}
-        <a
-          href="https://apps.apple.com/us/app/kettlebell-interval-timer/id6759739598"
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{ borderBottom: "1px solid var(--border)" }}
-        >
-          workout timer
-        </a>
-        .
+        for hard-to-get restaurant tables.
       </p>
       <p style={pStyle}>
         I studied data science, business, and psychology at the
